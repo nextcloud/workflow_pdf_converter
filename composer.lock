@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cec1b310bc04842040e085cbfef5d570",
+    "content-hash": "d1df9512f0fe8e60ff066017a6ca9f1c",
     "packages": [],
     "packages-dev": [
         {
@@ -1769,8 +1769,7 @@
                 "issues": "https://github.com/nextcloud-deps/ocp/issues",
                 "source": "https://github.com/nextcloud-deps/ocp/tree/stable33"
             },
-            "time": "2026-11-14T03:57:12+00:00",
-            "published-time": "2026-11-14T03:57:17+00:00"
+            "time": "2026-11-14T03:57:12+00:00"
         },
         {
             "name": "nikic/php-parser",
@@ -3637,10 +3636,10 @@
     },
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": {},
-    "platform-dev": {},
+    "platform": [],
+    "platform-dev": [],
     "platform-overrides": {
-        "php": "8.2.35"
+        "php": "8.2.37"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.6.0"
 }
