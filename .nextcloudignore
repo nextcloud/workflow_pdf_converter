@@ -15,6 +15,8 @@ krankerl.toml
 node_modules
 package.json
 package-lock.json
+playwright
+playwright.config.ts
 .php-cs-fixer.cache
 .php-cs-fixer.dist.php
 README.md
@@ -22,6 +24,7 @@ screenshots
 src
 .stylelintrc.js
 stylelint.config.js
+test-results
 tests
 .tx
 webpack.js
