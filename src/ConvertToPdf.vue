@@ -4,11 +4,12 @@
 -->
 <template>
 	<NcSelect
-		v-model="currentValue"
+		:modelValue="currentValue"
 		:options="options"
-		track-by="id"
+		:aria-label-combobox="t('workflow_pdf_converter', 'PDF conversion')"
+		:clearable="false"
 		label="text"
-		@input="emitInput" />
+		@update:modelValue="emitInput" />
 </template>
 
 <script>
@@ -37,12 +38,12 @@ export default {
 	components: { NcSelect },
 	props: {
 		modelValue: {
-			default: pdfConvertOptions[0],
+			default: pdfConvertOptions[0].id,
 			type: String,
 		},
 	},
 
-	emits: ['update:model-value'],
+	emits: ['update:modelValue'],
 	data() {
 		return {
 			options: pdfConvertOptions,
@@ -60,17 +61,18 @@ export default {
 	},
 
 	methods: {
+		t,
+
 		emitInput(value) {
-			this.$emit('update:model-value', '' + value.id)
+			this.$emit('update:modelValue', '' + value.id)
 		},
 	},
 }
 </script>
 
 <style scoped>
-	.multiselect {
-		width: 100%;
-		margin: auto;
-		text-align: center;
+	.v-select {
+		width: 400px;
+		max-width: 100%;
 	}
 </style>

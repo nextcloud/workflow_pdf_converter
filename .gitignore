@@ -5,3 +5,5 @@ build/
 vendor/
 js/
 .php-cs-fixer.cache
+playwright-report/
+test-results/
